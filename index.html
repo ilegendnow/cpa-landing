@@ -1,1 +1,141 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>عروضنا</title><style>body{font-family:sans-serif;background:#0b0e1a;color:#fff;text-align:center;padding:40px}a{display:block;margin:14px auto;max-width:420px;padding:16px;background:#1a2140;border:1px solid #28315e;border-radius:14px;color:#fff;text-decoration:none;font-weight:bold}</style></head><body><h1>اختر عرضك</h1><a href="game-install.html">🎮 Domino Cafe — لعبة الكافيه</a><a href="survey-rewards.html">🪙 مكافآت العملات</a><a href="sweepstakes.html">⚽ سجّل هدفين — ادخل السحب</a><a href="fitness-app.html">💪 Fitness AI</a><a href="utility-install.html">📶 WiMap</a></body></html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عروضنا — اختر عرضك وابدأ</title>
+<meta name="description" content="عروض مختارة بعناية: ألعاب، مكافآت، لياقة وأدوات. اختر عرضك وابدأ بخطوات بسيطة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0e1a;--card:#141a33;--card2:#1a2142;--line:#28315e;--txt:#f2f4ff;--mut:#a7b0d8;--acc:#6c5ce7;--acc2:#00d2a8;--gold:#ffb020}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--txt);line-height:1.8;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(11,14,26,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.logo{font-weight:900;font-size:22px}
+.logo span{color:var(--acc2)}
+.topbar nav a{margin-inline-start:18px;color:var(--mut);font-weight:700;font-size:15px}
+.topbar nav a:hover{color:#fff}
+.hero{position:relative;padding:70px 18px 50px;text-align:center;background:radial-gradient(900px 420px at 50% -80px,rgba(108,92,231,.45),transparent 60%),radial-gradient(600px 300px at 85% 10%,rgba(0,210,168,.18),transparent 60%)}
+.hero h1{font-size:clamp(30px,6vw,52px);font-weight:900;line-height:1.3}
+.hero h1 em{font-style:normal;color:var(--acc2)}
+.hero p{color:var(--mut);font-size:clamp(16px,2.5vw,20px);max-width:640px;margin:16px auto 0}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px}
+.chip b{color:var(--gold)}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+.sec-title{text-align:center;font-size:clamp(24px,4vw,34px);font-weight:900;margin:56px 0 8px}
+.sec-sub{text-align:center;color:var(--mut);margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--acc)}
+.card .img{position:relative;height:180px;overflow:hidden}
+.card .img img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--gold);color:#1a1200;font-weight:800;font-size:13px;padding:4px 12px;border-radius:999px}
+.badge.hot{background:#ff5470;color:#fff}
+.card .body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:21px;font-weight:800}
+.card .geo{color:var(--acc2);font-weight:700;font-size:14px}
+.card p{color:var(--mut);font-size:15px;flex:1}
+.btn{display:block;text-align:center;background:linear-gradient(90deg,var(--acc),#8a7bff);color:#fff;font-weight:800;font-size:17px;padding:13px;border-radius:14px;margin-top:10px;transition:opacity .2s}
+.btn:hover{opacity:.9}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}
+.step .n{width:52px;height:52px;margin:0 auto 12px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900}
+.step h4{font-size:18px;margin-bottom:6px}
+.step p{color:var(--mut);font-size:15px}
+.note{background:#141a33;border:1px solid var(--line);border-inline-start:5px solid var(--gold);border-radius:14px;padding:18px 20px;margin:40px 0;color:var(--mut);font-size:15px}
+.note b{color:#fff}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+.faq summary{font-weight:800;cursor:pointer;font-size:16px}
+.faq p{color:var(--mut);margin-top:8px;font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 18px;text-align:center;color:var(--mut);font-size:14px}
+footer .logo{margin-bottom:8px}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+<div class="logo">عروض<span>نا</span></div>
+<nav><a href="#offers">العروض</a><a href="#how">إزاي تبدأ؟</a><a href="#faq">أسئلة شائعة</a></nav>
+</div></header>
+
+<section class="hero">
+<h1>اختر عرضك… <em>وابدأ في دقائق</em></h1>
+<p>عروض مختارة بعناية من ألعاب ومكافآت ولياقة وأدوات — كل عرض له صفحة شرح واضحة بالشروط قبل ما تبدأ.</p>
+<div class="chips">
+<div class="chip">🎮 <b>5</b> عروض نشطة</div>
+<div class="chip">🌍 مصر · السعودية · الإمارات · الكويت</div>
+<div class="chip">⚡ بداية في أقل من دقيقتين</div>
+</div>
+</section>
+
+<div class="wrap">
+<h2 class="sec-title" id="offers">العروض المتاحة الآن</h2>
+<p class="sec-sub">اضغط على أي عرض لعرض التفاصيل والشروط قبل البدء</p>
+<div class="grid">
+
+<article class="card">
+<div class="img"><img src="assets/hero-game.jpg" alt="Domino Cafe"><span class="badge">مصر 🇪🇬</span></div>
+<div class="body"><h3>Domino Cafe — لعبة الكافيه</h3><div class="geo">لعبة موبايل · تثبيت وتشغيل</div>
+<p>ابنِ الكافيه بتاعك، استقبل الزبائن وطوّر مكانك خطوة بخطوة في لعبة إدارة خفيفة وممتعة.</p>
+<a class="btn" href="game-install.html">شوف العرض وابدأ</a></div>
+</article>
+
+<article class="card">
+<div class="img"><img src="assets/hero-coins.webp" alt="مكافآت العملات"><span class="badge hot">الأعلى تحويلًا</span></div>
+<div class="body"><h3>مكافآت العملات</h3><div class="geo">الإمارات 🇦🇪 · استبيانات ونقاط</div>
+<p>شارك في استبيانات متاحة واجمع نقاط مقابل وقتك ورأيك، وتابع نقاطك من حسابك.</p>
+<a class="btn" href="survey-rewards.html">شوف العرض وابدأ</a></div>
+</article>
+
+<article class="card">
+<div class="img"><img src="assets/hero-football.webp" alt="سجّل هدفين"><span class="badge">السعودية 🇸🇦</span></div>
+<div class="body"><h3>سجّل هدفين — ادخل السحب</h3><div class="geo">لعبة كرة · فرصة للفوز</div>
+<p>العب وسجّل هدفين عشان تدخل السحب. الفوز حسب شروط السحب وعدد المشاركين، من غير أي ضمان.</p>
+<a class="btn" href="sweepstakes.html">شوف العرض وابدأ</a></div>
+</article>
+
+<article class="card">
+<div class="img"><img src="assets/hero-fitness.webp" alt="Fitness AI"><span class="badge">السعودية 🇸🇦</span></div>
+<div class="body"><h3>Fitness AI — لياقتك بالذكاء الاصطناعي</h3><div class="geo">تطبيق صحة ولياقة</div>
+<p>خطط تمارين ومتابعة ذكية تساعدك تنظم لياقتك من تليفونك، بخطوات بسيطة تناسب يومك.</p>
+<a class="btn" href="fitness-app.html">شوف العرض وابدأ</a></div>
+</article>
+
+<article class="card">
+<div class="img"><img src="assets/hero-wifi.jpg" alt="WiMap"><span class="badge">الكويت 🇰🇼</span></div>
+<div class="body"><h3>WiMap — خريطة الواي فاي</h3><div class="geo">أداة شبكات · خرائط اتصال</div>
+<p>اكتشف شبكات الواي فاي المتاحة حولك على الخريطة وخطط لاتصالك قبل ما تتحرك.</p>
+<a class="btn" href="utility-install.html">شوف العرض وابدأ</a></div>
+</article>
+
+</div>
+
+<h2 class="sec-title" id="how">إزاي تبدأ؟</h2>
+<p class="sec-sub">ثلاث خطوات بس</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><h4>اختر عرضك</h4><p>اختار العرض المناسب لبلدك واهتمامك من القائمة اللي فوق.</p></div>
+<div class="step"><div class="n">2</div><h4>اقرأ الشروط</h4><p>كل صفحة عرض فيها شرح واضح للخطوات والشروط قبل ما تبدأ.</p></div>
+<div class="step"><div class="n">3</div><h4>ابدأ من الزرار</h4><p>اضغط زرار البدء في صفحة العرض وأكمل الخطوات المطلوبة.</p></div>
+</div>
+
+<div class="note"><b>ملحوظة مهمة:</b> العروض دي من شركاء خارجيين، وكل عرض له شروطه الخاصة (البلد، نوع الجهاز، وخطوات الإكمال). النقاط والمكافآت والسحوبات تخضع لشروط مقدم العرض، ومفيش ضمان لأي مبلغ أو فوز. اقرأ شروط كل عرض في صفحته قبل البدء.</div>
+
+<h2 class="sec-title" id="faq">أسئلة شائعة</h2>
+<p class="sec-sub">إجابات سريعة قبل ما تبدأ</p>
+<div class="faq">
+<details><summary>هل العروض متاحة في بلدي؟</summary><p>كل عرض مخصص لبلد معينة مكتوبة على بطاقته وفي صفحته. لو بلدك مش مذكورة، العرض غالبًا مش هيكمل معاك — اختر عرض بلدك.</p></details>
+<details><summary>هل البدء بيكلف حاجة؟</summary><p>التسجيل والبدء في العروض المعروضة من غير رسوم من جهتنا، لكن بعض العروض قد تتطلب خطوات إضافية حسب شروط مقدمها — وده موضح في صفحة كل عرض.</p></details>
+<details><summary>إزاي أتأكد إن خطواتي اكتملت؟</summary><p>أكمل كل الخطوات المطلوبة داخل العرض نفسه من غير ما تقفل الصفحة في النص، واتبع التعليمات الظاهرة لحد النهاية.</p></details>
+<details><summary>ليه في عروض بتختفي أو بتتغير؟</summary><p>العروض بتتغير حسب توفرها عند الشركاء. بنحدث القائمة أول بأول، ولو عرض اختفى جرّب عرض تاني متاح لبلدك.</p></details>
+</div>
+</div>
+
+<footer>
+<div class="logo">عروض<span>نا</span></div>
+<p>عروض مختارة بعناية — اقرأ شروط كل عرض قبل البدء. © 2026</p>
+</footer>
+</body>
+</html>
